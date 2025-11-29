@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    background: orange;
+    padding: 20px;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    background: beige;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+label {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+#res {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+.tariff-table {
+    margin: 20px auto;        
+    background-color: rgba(0, 255, 229, 0.992);   
+    color: black;
+    width: 60%;              
+    text-align: center;
+}
+
+.tariff-table th,
+.tariff-table td {
+    padding: 10px;
+    border: 1px solid rgb(15, 5, 5);
+}

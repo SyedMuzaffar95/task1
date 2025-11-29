@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Bill Calculator</title>
+    <link type="text/css" rel="stylesheet" href="../css/elebillcalc.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Electricty Bill Calculator</h1>
+        <h2>Name:Syed Muzaffar
+            <p>Idno:2500030212</p>
+        </h2>
+        <h3>Current Tariff Status</h3>
+        <hr>
+        <table border="1" class="tariff-table">
+            <tr>
+            <th>Units</th>
+            <th>Rate per Unit (₹)</th>
+            </tr>
+            <tr>
+                <td>0-100</td>
+                <td>5</td>
+            </tr>
+            <tr>
+                <td>101-200</td>
+                <td>7</td>
+            </tr>
+            <tr>
+                <td>201 and above</td>
+                <td>10</td>
+            </tr>
+        </table>
+        <br>
+       <h3>Enter units consumed:<br>
+        <input type="number" class="search-box" id ="unit"></h3>
+        <button onclick="calcation()">Calculate</button>
+        <h3 id="res"></h3>
+    </div>
+    
+
+    <script src="../jsfiles/elecbilcalc.js"></script>
+</body>
+</html>
